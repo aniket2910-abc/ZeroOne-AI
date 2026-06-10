@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZeroOne AI</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+<body>
+<div class="app">
+
+<div class="topbar">
+<div class="logo">
+<i class="fa-solid fa-robot"></i>
+ZeroOne AI
+<p class="dev-name"></p>
+</div>
+</div>
+
+<div class="chat-box" id="chatBox">
+
+<div class="bot-message">
+Hello 👋<br>
+How can I help you today?
+</div>
+
+</div>
+
+<div class="input-area">
+
+<input
+type="text"
+id="userInput"
+placeholder="speak or type..."
+speech
+x-webkit-speech
+>
+<button id="micBtn" type="button">🎤</button>
+<button onclick="sendMessage()">
+<i class="fa-solid fa-arrow-up"></i>
+</button>
+
+</div>
+
+</div>
+<div id="voicePopup" class="voice-popup">
+🎤 Listening...
+</div>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
